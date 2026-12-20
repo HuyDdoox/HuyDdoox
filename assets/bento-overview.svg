@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 384" width="1200" height="384" role="img" aria-label="System Architecture and Engineering Profile">
+  <defs>
+    <linearGradient id="termGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#070B14" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1324" />
+      <stop offset="100%" stop-color="#080D18" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;
+    }
+    .line {
+      opacity: 0;
+      animation: reveal 0.4s ease-out forwards;
+    }
+    .l1 { animation-delay: 0.1s; }
+    .l2 { animation-delay: 0.3s; }
+    .l3 { animation-delay: 0.5s; }
+    .l4 { animation-delay: 0.7s; }
+    .l5 { animation-delay: 0.9s; }
+    .l6 { animation-delay: 1.1s; }
+    .l7 { animation-delay: 1.4s; }
+    .l8 { animation-delay: 1.65s; }
+    .l9 { animation-delay: 1.95s; }
+    .l10 { animation-delay: 2.2s; }
+    .cursor {
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateX(-3px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Section Eyebrow -->
+  <text x="6" y="19" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#64748B">
+    <tspan fill="#38BDF8">// 01</tspan>  —  SYSTEM ARCHITECTURE &amp; ENGINEERING PROFILE
+  </text>
+  <line x1="422" y1="15" x2="1196" y2="15" stroke="#1E293B" stroke-width="1" />
+
+  <!-- LEFT BENTO: Interactive Dark Glass Terminal (height = 342px) -->
+  <g>
+    <rect x="4" y="36" width="680" height="342" rx="14" fill="url(#termGrad)" stroke="#1E293B" stroke-width="1.3" />
+    <!-- Top Bar -->
+    <path d="M 18 36 L 670 36 Q 684 36 684 50 L 684 72 L 4 72 L 4 50 Q 4 36 18 36 Z" fill="#111827" />
+    <line x1="4" y1="72" x2="684" y2="72" stroke="#1E293B" stroke-width="1" />
+    <circle cx="24" cy="54" r="5" fill="#334155" />
+    <circle cx="42" cy="54" r="5" fill="#334155" />
+    <circle cx="60" cy="54" r="5" fill="#38BDF8" fill-opacity="0.7" />
+    <text x="344" y="58" text-anchor="middle" class="mono" font-size="11.8" fill="#94A3B8" font-weight="500">
+      huydo@architect: ~/system — zsh
+    </text>
+
+    <!-- Terminal Lines -->
+    <g class="mono" font-size="13">
+      <text x="24" y="102" class="line l1">
+        <tspan fill="#10B981" font-weight="700">huydo@architect</tspan><tspan fill="#475569">:</tspan><tspan fill="#38BDF8">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F8FAFC" font-weight="600">whoami --profile</tspan>
+      </text>
+
+      <text x="24" y="130" class="line l2">
+        <tspan fill="#64748B">name       :</tspan> <tspan fill="#F8FAFC" font-weight="600">Do Quang Huy</tspan> <tspan fill="#38BDF8">(HuyDdoox)</tspan>
+      </text>
+
+      <text x="24" y="155" class="line l3">
+        <tspan fill="#64748B">role       :</tspan> <tspan fill="#E2E8F0">Full-Stack &amp; Backend Lead / System Architect</tspan>
+      </text>
+
+      <text x="24" y="180" class="line l4">
+        <tspan fill="#64748B">core_stack :</tspan> <tspan fill="#38BDF8">TypeScript · Next.js 14 · Node.js · Express · Prisma</tspan>
+      </text>
+
+      <text x="24" y="205" class="line l5">
+        <tspan fill="#64748B">ecosystem  :</tspan> <tspan fill="#CBD5E1">React · Tailwind · PostgreSQL · Supabase · PHP · MySQL</tspan>
+      </text>
+
+      <text x="24" y="230" class="line l6">
+        <tspan fill="#64748B">qa_devops  :</tspan> <tspan fill="#A5B4FC">Turborepo · Vitest · Playwright E2E · GitHub Actions</tspan>
+      </text>
+
+      <text x="24" y="266" class="line l7">
+        <tspan fill="#10B981" font-weight="700">huydo@architect</tspan><tspan fill="#475569">:</tspan><tspan fill="#38BDF8">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F8FAFC" font-weight="600">cat engineering-focus.md</tspan>
+      </text>
+
+      <text x="24" y="292" class="line l8" fill="#CBD5E1" font-style="italic">
+        "Clean architecture, strict type-safety, atomic data flows &amp; sharp UX."
+      </text>
+
+      <text x="24" y="326" class="line l9">
+        <tspan fill="#10B981" font-weight="700">huydo@architect</tspan><tspan fill="#475569">:</tspan><tspan fill="#38BDF8">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F8FAFC" font-weight="600">systemctl status craft</tspan>
+      </text>
+
+      <!-- Status Row with Vector Checkmarks + Blinking Cursor Rect -->
+      <g class="line l10">
+        <polyline points="24 351 28 355 35 346" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="42" y="355" fill="#E2E8F0">Cloud Systems</text>
+
+        <polyline points="172 351 176 355 183 346" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="190" y="355" fill="#E2E8F0">Gym &amp; Discipline</text>
+
+        <polyline points="344 351 348 355 355 346" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="362" y="355" fill="#E2E8F0">Continuous R&amp;D</text>
+
+        <rect x="488" y="342" width="8" height="15" rx="1.5" fill="#38BDF8" class="cursor" />
+      </g>
+    </g>
+  </g>
+
+  <!-- RIGHT BENTO: 2x2 Engineering Pillars Grid (exact 342px total height: 163 + 16 + 163) -->
+  <!-- Pillar 1: Security & Auth -->
+  <g transform="translate(700, 36)">
+    <rect x="0" y="0" width="240" height="163" rx="14" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.3" />
+    <rect x="18" y="0" width="44" height="2" rx="1" fill="#38BDF8" />
+    <rect x="18" y="18" width="34" height="34" rx="9" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.1" />
+    <g transform="translate(26, 26)" fill="none" stroke="#38BDF8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 9 1 L 2 4 V 9 C 2 13.5 5 16.5 9 18 C 13 16.5 16 13.5 16 9 V 4 L 9 1 Z" />
+      <polyline points="6 9.5 8.2 11.7 12.5 7.2" />
+    </g>
+    <text x="18" y="78" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Security &amp; Auth</text>
+    <text x="18" y="102" class="sans" font-size="12.2" fill="#94A3B8">6-role RBAC permissions,</text>
+    <text x="18" y="121" class="sans" font-size="12.2" fill="#94A3B8">JWT refresh rotation, Google</text>
+    <text x="18" y="140" class="sans" font-size="12.2" fill="#94A3B8">OAuth 2.0 &amp; SMTP OTP flows.</text>
+  </g>
+
+  <!-- Pillar 2: Type-Safe Monorepos -->
+  <g transform="translate(956, 36)">
+    <rect x="0" y="0" width="240" height="163" rx="14" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.3" />
+    <rect x="18" y="0" width="44" height="2" rx="1" fill="#818CF8" />
+    <rect x="18" y="18" width="34" height="34" rx="9" fill="#0F172A" stroke="#312E81" stroke-width="1.1" />
+    <g transform="translate(26, 26)" fill="none" stroke="#818CF8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="9 2 1 6 9 10 17 6 9 2" />
+      <polyline points="1 10 9 14 17 10" />
+      <polyline points="1 14 9 18 17 14" />
+    </g>
+    <text x="18" y="78" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Type-Safe Monorepos</text>
+    <text x="18" y="102" class="sans" font-size="12.2" fill="#94A3B8">Turborepo workspaces with</text>
+    <text x="18" y="121" class="sans" font-size="12.2" fill="#94A3B8">shared DTOs &amp; strict Zod</text>
+    <text x="18" y="140" class="sans" font-size="12.2" fill="#94A3B8">contracts across Web &amp; API.</text>
+  </g>
+
+  <!-- Pillar 3: Data Architecture -->
+  <g transform="translate(700, 215)">
+    <rect x="0" y="0" width="240" height="163" rx="14" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.3" />
+    <rect x="18" y="0" width="44" height="2" rx="1" fill="#10B981" />
+    <rect x="18" y="18" width="34" height="34" rx="9" fill="#0F172A" stroke="#065F46" stroke-width="1.1" />
+    <g transform="translate(26, 26)" fill="none" stroke="#10B981" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="9" cy="4" rx="6.5" ry="2.6" />
+      <path d="M 2.5 4 V 14 C 2.5 15.5 5.4 16.6 9 16.6 C 12.6 16.6 15.5 15.5 15.5 14 V 4" />
+      <path d="M 2.5 9 C 2.5 10.5 5.4 11.6 9 11.6 C 12.6 11.6 15.5 10.5 15.5 9" />
+    </g>
+    <text x="18" y="78" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Data Architecture</text>
+    <text x="18" y="102" class="sans" font-size="12.2" fill="#94A3B8">Normalized PostgreSQL &amp;</text>
+    <text x="18" y="121" class="sans" font-size="12.2" fill="#94A3B8">Prisma schemas, soft-delete</text>
+    <text x="18" y="140" class="sans" font-size="12.2" fill="#94A3B8">&amp; atomic billing pipelines.</text>
+  </g>
+
+  <!-- Pillar 4: Quality Automation -->
+  <g transform="translate(956, 215)">
+    <rect x="0" y="0" width="240" height="163" rx="14" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.3" />
+    <rect x="18" y="0" width="44" height="2" rx="1" fill="#38BDF8" />
+    <rect x="18" y="18" width="34" height="34" rx="9" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.1" />
+    <g transform="translate(26, 26)" fill="none" stroke="#38BDF8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="1 10 5 10 7.5 3 11 15 13.5 10 17 10" />
+    </g>
+    <text x="18" y="78" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Quality Automation</text>
+    <text x="18" y="102" class="sans" font-size="12.2" fill="#94A3B8">134 Vitest &amp; Supertest</text>
+    <text x="18" y="121" class="sans" font-size="12.2" fill="#94A3B8">integration suites plus 21</text>
+    <text x="18" y="140" class="sans" font-size="12.2" fill="#94A3B8">Playwright E2E CI scenarios.</text>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 214" width="388" height="214" role="img" aria-label="POS Restaurant Backend System">
+  <defs>
+    <linearGradient id="posBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1324" />
+      <stop offset="100%" stop-color="#080D18" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;
+    }
+  </style>
+
+  <rect x="2" y="2" width="384" height="210" rx="14" fill="url(#posBg)" stroke="#1E293B" stroke-width="1.4" />
+  <rect x="22" y="2" width="56" height="2" rx="1" fill="#818CF8" />
+
+  <!-- Header Row: Icon + Status Pill -->
+  <rect x="22" y="20" width="34" height="34" rx="9" fill="#0F172A" stroke="#312E81" stroke-width="1.1" />
+  <g transform="translate(30, 28)" fill="none" stroke="#818CF8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="2" width="14" height="6" rx="1.5" />
+    <rect x="2" y="10" width="14" height="6" rx="1.5" />
+    <circle cx="5.5" cy="5" r="0.8" fill="#818CF8" />
+    <circle cx="5.5" cy="13" r="0.8" fill="#818CF8" />
+  </g>
+
+  <rect x="234" y="25" width="132" height="24" rx="12" fill="#131632" stroke="#312E81" stroke-width="1" />
+  <circle cx="249" cy="37" r="3" fill="#818CF8" />
+  <text x="260" y="40.5" class="mono" font-size="10" font-weight="700" letter-spacing="0.7" fill="#A5B4FC">BACKEND SYSTEM</text>
+
+  <!-- Title & Description -->
+  <text x="22" y="82" class="sans" font-size="19" font-weight="800" fill="#F8FAFC">POS Restaurant</text>
+  <text x="22" y="106" class="sans" font-size="12.4" fill="#94A3B8">Modular F&amp;B Point-of-Sale &amp; table order</text>
+  <text x="22" y="124" class="sans" font-size="12.4" fill="#94A3B8">backend built with strict TypeScript APIs.</text>
+
+  <!-- Tech Pills -->
+  <g transform="translate(22, 140)" class="mono" font-size="10.8" font-weight="500">
+    <rect x="0" y="0" width="88" height="24" rx="6" fill="#0F172A" stroke="#1E293B" />
+    <text x="44" y="15.5" text-anchor="middle" fill="#CBD5E1">TypeScript</text>
+
+    <rect x="96" y="0" width="76" height="24" rx="6" fill="#0F172A" stroke="#1E293B" />
+    <text x="134" y="15.5" text-anchor="middle" fill="#CBD5E1">Node.js</text>
+
+    <rect x="180" y="0" width="82" height="24" rx="6" fill="#0F172A" stroke="#1E293B" />
+    <text x="221" y="15.5" text-anchor="middle" fill="#CBD5E1">REST API</text>
+  </g>
+
+  <!-- Bottom Action Bar -->
+  <line x1="22" y1="176" x2="366" y2="176" stroke="#1E293B" stroke-width="1" />
+  <text x="22" y="196" class="mono" font-size="11.2" font-weight="600" fill="#A5B4FC">github.com/HuyDdoox/pos_restaurant</text>
+  <g transform="translate(352, 186)" fill="none" stroke="#A5B4FC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="2" y1="10" x2="10" y2="2" />
+    <polyline points="4 2 10 2 10 8" />
+  </g>
+</svg>
