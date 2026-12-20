@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Do Quang Huy - Cyber Architect Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0B1222" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="1" />
+      <stop offset="85%" stop-color="#34D399" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="handleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45" />
+    </linearGradient>
+
+    <radialGradient id="cyanOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="indigoOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.26" />
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.9" stroke-opacity="0.55" />
+      <circle cx="0" cy="0" r="1.1" fill="#38BDF8" fill-opacity="0.35" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="316" rx="18" />
+    </clipPath>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;
+    }
+    .pulse-orb {
+      animation: orbFloat 7s ease-in-out infinite;
+      transform-origin: center;
+    }
+    .pulse-orb-2 {
+      animation: orbFloat2 9s ease-in-out infinite;
+      transform-origin: center;
+    }
+    .pulse-dot {
+      animation: dotPulse 2s ease-in-out infinite;
+    }
+    .scan-laser {
+      animation: laserSweep 4.5s ease-in-out infinite;
+    }
+    .chip-fade {
+      animation: fadeUp 0.9s ease-out both;
+    }
+    .grid-drift {
+      animation: gridPulse 6s ease-in-out infinite;
+    }
+    @keyframes orbFloat {
+      0%, 100% { opacity: 0.85; transform: translate(0px, 0px) scale(1); }
+      50% { opacity: 1; transform: translate(18px, -10px) scale(1.07); }
+    }
+    @keyframes orbFloat2 {
+      0%, 100% { opacity: 0.8; transform: translate(0px, 0px) scale(1); }
+      50% { opacity: 1; transform: translate(-20px, 12px) scale(1.08); }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes laserSweep {
+      0% { transform: translateX(-420px); opacity: 0.2; }
+      50% { opacity: 1; }
+      100% { transform: translateX(420px); opacity: 0.2; }
+    }
+    @keyframes gridPulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base gradient -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)" />
+
+    <!-- Architectural Blueprint Grid -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#cyberGrid)" class="grid-drift" />
+
+    <!-- Ambient Orbs -->
+    <circle cx="220" cy="80" r="240" fill="url(#cyanOrb)" class="pulse-orb" />
+    <circle cx="990" cy="240" r="260" fill="url(#indigoOrb)" class="pulse-orb-2" />
+
+    <!-- Subtle Decorative Architectural Nodes -->
+    <g stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1" fill="none">
+      <path d="M 48 64 L 96 64 L 112 80" />
+      <circle cx="112" cy="80" r="2.5" fill="#38BDF8" fill-opacity="0.6" />
+      <path d="M 1152 256 L 1104 256 L 1088 240" />
+      <circle cx="1088" cy="240" r="2.5" fill="#818CF8" fill-opacity="0.6" />
+    </g>
+
+    <!-- Animated Top Laser Accent -->
+    <rect x="0" y="2" width="1200" height="3" fill="#1E293B" />
+    <rect x="250" y="2" width="700" height="3" fill="url(#accentLine)" class="scan-laser" filter="url(#glow)" />
+
+    <!-- Status Pill Badge -->
+    <g transform="translate(345, 36)">
+      <rect x="0" y="0" width="510" height="30" rx="15" fill="#0B1325" stroke="#1E3A5F" stroke-width="1.2" />
+      <circle cx="22" cy="15" r="4.5" fill="#10B981" class="pulse-dot" filter="url(#glow)">
+        <animate attributeName="r" values="4;5.2;4" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <text x="38" y="19.5" class="mono" font-size="11.5" font-weight="600" fill="#94A3B8" letter-spacing="1.1">
+        AVAILABLE FOR FULL-STACK &amp; BACKEND ENGINEERING • <tspan fill="#38BDF8">GITHUB PRO</tspan>
+      </text>
+    </g>
+
+    <!-- Main Display Title -->
+    <text x="600" y="138" text-anchor="middle" class="sans" font-size="52" font-weight="800" letter-spacing="2.2" fill="#F8FAFC">
+      DO QUANG HUY <tspan fill="url(#handleGrad)">// HuyDdoox</tspan>
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="182" text-anchor="middle" class="mono" font-size="16" font-weight="500" fill="#CBD5E1" letter-spacing="0.6">
+      Full-Stack &amp; Backend Engineer  <tspan fill="#38BDF8">•</tspan>  System Architecture  <tspan fill="#818CF8">•</tspan>  TypeScript &amp; Cloud Ecosystem
+    </text>
+
+    <!-- Divider Accent -->
+    <line x1="420" y1="208" x2="780" y2="208" stroke="url(#accentLine)" stroke-width="1.5" />
+
+    <!-- 4 Glassmorphism Metric Chips -->
+    <g class="chip-fade" transform="translate(88, 232)">
+      <!-- Chip 1 -->
+      <rect x="0" y="0" width="240" height="44" rx="10" fill="#0F172A" fill-opacity="0.86" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="0" y="10" width="3" height="24" rx="1.5" fill="#38BDF8" />
+      <text x="122" y="27" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">
+        ⚡ Monorepo &amp; Micro-APIs
+      </text>
+
+      <!-- Chip 2 -->
+      <rect x="260" y="0" width="250" height="44" rx="10" fill="#0F172A" fill-opacity="0.86" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="260" y="10" width="3" height="24" rx="1.5" fill="#818CF8" />
+      <text x="387" y="27" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">
+        🛡️ RBAC • OAuth2 • JWT Security
+      </text>
+
+      <!-- Chip 3 -->
+      <rect x="530" y="0" width="242" height="44" rx="10" fill="#0F172A" fill-opacity="0.86" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="530" y="10" width="3" height="24" rx="1.5" fill="#10B981" />
+      <text x="653" y="27" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">
+        🗄️ Prisma • PostgreSQL • Supabase
+      </text>
+
+      <!-- Chip 4 -->
+      <rect x="792" y="0" width="232" height="44" rx="10" fill="#0F172A" fill-opacity="0.86" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="792" y="10" width="3" height="24" rx="1.5" fill="#38BDF8" />
+      <text x="910" y="27" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">
+        🧪 Vitest &amp; Playwright CI
+      </text>
+    </g>
+  </g>
+
+  <!-- Outer Card Border -->
+  <rect x="2" y="2" width="1196" height="316" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.6" />
+</svg>
