@@ -1,23 +1,23 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Do Quang Huy - System Architect" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Do Quang Huy - Full-Stack Web Developer" />
 </div>
 
 <div align="center">
-  <a href="https://github.com/HuyDdoox"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=DO+QUANG+HUY+%2F%2F+FULL-STACK+%26+BACKEND+ENGINEER;ARCHITECTING+TYPE-SAFE+APIS+%26+SCALABLE+WEB+SYSTEMS;TYPESCRIPT+%E2%80%A2+NEXT.JS+14+%E2%80%A2+NODE.JS+%E2%80%A2+PRISMA+%E2%80%A2+POSTGRESQL" alt="Typing Headline" /></a>
+  <a href="https://github.com/HuyDdoox"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=DO+QUANG+HUY+%2F%2F+FULL-STACK+WEB+DEVELOPER;BUILDING+RESPONSIVE+UI+%26+TYPE-SAFE+RESTFUL+APIS;REACTJS+%E2%80%A2+NEXT.JS+14+%E2%80%A2+TYPESCRIPT+%E2%80%A2+NODE.JS+%E2%80%A2+POSTGRESQL" alt="Typing Headline" /></a>
 </div>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=HuyDdoox&color=38BDF8&style=flat-square&label=VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/GITHUB-PRO-818CF8?style=flat-square&logo=github&logoColor=white&labelColor=0B1120" alt="GitHub PRO" />
   <a href="mailto:huyqddoox@gmail.com"><img src="https://img.shields.io/badge/EMAIL-huyqddoox%40gmail.com-38BDF8?style=flat-square&logo=gmail&logoColor=38BDF8&labelColor=0B1120" alt="Email HuyDdoox" /></a>
-  <a href="https://github.com/HuyDdoox?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-15_PROJECTS-1E293B?style=flat-square&logo=git&logoColor=38BDF8&labelColor=0B1120" alt="All Repositories" /></a>
-  <a href="https://fitcore-huydo2.vercel.app"><img src="https://img.shields.io/badge/PRODUCTION-FITCORE_CLOUD-10B981?style=flat-square&logo=vercel&logoColor=10B981&labelColor=0B1120" alt="FitCore Live Production" /></a>
+  <img src="https://img.shields.io/badge/LOCATION-HO_CHI_MINH_CITY-818CF8?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0B1120" alt="Ho Chi Minh City" />
+  <a href="https://github.com/HuyDdoox?tab=repositories"><img src="https://img.shields.io/badge/FEATURED-4_PROJECTS-1E293B?style=flat-square&logo=git&logoColor=38BDF8&labelColor=0B1120" alt="Featured Repositories" /></a>
+  <a href="https://fitcore-huydo2.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-FITCORE-10B981?style=flat-square&logo=vercel&logoColor=10B981&labelColor=0B1120" alt="FitCore Live Demo" /></a>
 </p>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/bento-overview.svg" width="100%" alt="System Architecture and Engineering Profile" />
+  <img src="./assets/bento-overview.svg" width="100%" alt="Full-Stack Web Developer Profile" />
 </div>
 
 <br/>
